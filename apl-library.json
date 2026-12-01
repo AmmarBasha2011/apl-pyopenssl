@@ -1,0 +1,20 @@
+{
+  "name": "pyopenssl",
+  "package": "pyopenssl",
+  "version": "1.0.0",
+  "title": "مكتبة pyopenssl — التشفير والشهادات للغة APL",
+  "description": "التشفير والشهادات. كلمات عربية للغة APL تلف حزمة OpenSSL.",
+  "entry": "pyopenssl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyopenssl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyopenssl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyopenssl"
+}
